@@ -1,0 +1,64 @@
+#include <stdio.h>
+
+int main() {
+    int choice, score = 0;
+
+    printf("********* QUIZ ON INDIAN SPORTS HISTORY *********\n\n");
+    printf("Instructions:\n");
+    printf("→ Each question has 4 options.\n");
+    printf("→ Enter the option number (1-4).\n\n");
+
+    // Question 1
+    printf("1. Who is known as the 'Flying Sikh' of India?\n");
+    printf("1) Milkha Singh\n2) P. T. Usha\n3) Kapil Dev\n4) Dhyan Chand\n");
+    printf("Your answer: ");
+    scanf("%d", &choice);
+    if (choice == 1)
+        score++;
+
+    // Question 2
+    printf("\n2. Which Indian cricketer is known as the 'Master Blaster'?\n");
+    printf("1) Rahul Dravid\n2) Sachin Tendulkar\n3) Virat Kohli\n4) Saurav Ganguly\n");
+    printf("Your answer: ");
+    scanf("%d", &choice);
+    if (choice == 2)
+        score++;
+
+    // Question 3
+    printf("\n3. In which sport did Saina Nehwal become famous?\n");
+    printf("1) Tennis\n2) Badminton\n3) Table Tennis\n4) Wrestling\n");
+    printf("Your answer: ");
+    scanf("%d", &choice);
+    if (choice == 2)
+        score++;
+
+    // Question 4
+    printf("\n4. Which Indian hockey player is known as the 'Wizard of Hockey'?\n");
+    printf("1) Sandeep Singh\n2) Balbir Singh Sr.\n3) Dhyan Chand\n4) Rupinder Pal Singh\n");
+    printf("Your answer: ");
+    scanf("%d", &choice);
+    if (choice == 3)
+        score++;
+
+    // Question 5
+    printf("\n5. In which year did India win its first Cricket World Cup?\n");
+    printf("1) 1979\n2) 1983\n3) 1987\n4) 1992\n");
+    printf("Your answer: ");
+    scanf("%d", &choice);
+    if (choice == 2)
+        score++;
+
+    // Final Score
+    printf("\n********* QUIZ COMPLETED *********\n");
+    printf("Your total score: %d out of 5\n", score);
+
+    if (score == 5)
+        printf("Excellent! You're a sports expert!\n");
+    else if (score >= 3)
+        printf("Good job! You know quite a bit about Indian sports.\n");
+    else
+        printf("Keep learning about Indian sports history!\n");
+
+    return 0;
+}
+
